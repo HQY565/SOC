@@ -1,0 +1,16 @@
+# ModelSim and Libero generated files
+work/
+presynth/
+*.wlf
+*.vcd
+*.vpd
+*.ucdb
+*.log
+transcript
+modelsim.ini
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+# Keep the explicitly committed firmware/*.hex and firmware/*.mem.

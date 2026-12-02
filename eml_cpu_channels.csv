@@ -1,0 +1,11 @@
+channel,EML_Q12_result,expected_Q12,PASS
+0,4096,4096,True
+1,1257,1257,True
+2,6935,6935,True
+3,5120,5120,True
+4,3277,3277,True
+5,11031,11031,True
+6,-791,-791,True
+7,4484,4484,True
+8,3909,3909,True
+9,4125,4125,True
