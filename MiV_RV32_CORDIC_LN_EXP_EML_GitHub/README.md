@@ -11,7 +11,7 @@
 本研究在 Mi-V RV32 CPU 的 RTL 模擬環境中，使用 **Hyperbolic CORDIC** 實作自然對數 `ln`、指數 `exp`，再整合兩者形成教授指定的 **Exp-Minus-Log（EML）** 雙輸入運算子：
 
 $$
-\operatorname{EML}(x,y)=e^x-\ln(y),\quad y>0.
+\mathrm{EML}(x,y)=e^x-\ln(y),\quad y>0
 $$
 
 每種運算均建立「**單通道（或單條 EML lane）依序處理十筆**」和「**十通道平行處理十筆**」兩種架構。SoftConsole 編譯 RISC-V C 韌體、ModelSim 載入 HEX，由**真正的 Mi-V RV32 CPU RTL** 取指令並透過 **Memory-Mapped I/O（MMIO）** 寫入輸入、啟動運算、輪詢 DONE、讀回十筆結果、寫回 RAM 成功旗標，最後由 Testbench 比對結果及記錄時脈週期。
