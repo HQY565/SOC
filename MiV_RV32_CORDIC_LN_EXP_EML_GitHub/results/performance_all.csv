@@ -1,0 +1,6 @@
+function,scope,serial_cycles,parallel_cycles,saved_cycles,speedup_x,time_saved_us_at_10ns
+ln,core_only,169,16,153,10.562500,1.530
+exp,core_only,169,16,153,10.562500,1.530
+ln,cpu_system,522,352,170,1.482955,1.700
+exp,cpu_system,524,354,170,1.480226,1.700
+EML,cpu_system,558,388,170,1.438144,1.700
