@@ -1,0 +1,3 @@
+Error: The command 'configure_core' failed.
+Error: Failure when executing Tcl script. [ Line 6: STOP_AT B - ]
+Error: The Execute Script command failed.

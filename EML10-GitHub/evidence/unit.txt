@@ -1,0 +1,11 @@
+CH0 Q12=4096 expected=4096
+CH1 Q12=1257 expected=1257
+CH2 Q12=6935 expected=6935
+CH3 Q12=5120 expected=5120
+CH4 Q12=3277 expected=3277
+CH5 Q12=11031 expected=11031
+CH6 Q12=-791 expected=-791
+CH7 Q12=4484 expected=4484
+CH8 Q12=3909 expected=3909
+CH9 Q12=4125 expected=4125
+PASS: ten channels, ordering, stalls, errors, restart, invalid mask, reset (350 clocks)

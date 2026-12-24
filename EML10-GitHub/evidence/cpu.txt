@@ -1,0 +1,8 @@
+PASS reset held for missing lock or SRAM, release after 32 CPU clocks, lock loss
+PASS scenario 0 code=c0de300a tests=4 starts=8 reads=121 writes=172
+PASS scenario 1 code=e0010000 tests=0 starts=0 reads=1 writes=0
+PASS scenario 2 code=e0040106 tests=0 starts=2 reads=28 writes=43
+PASS scenario 3 code=e0020000 tests=0 starts=1 reads=10001 writes=22
+PASS scenario 4 code=e0030008 tests=0 starts=1 reads=6 writes=22
+PASS scenario 0 code=c0de300a tests=4 starts=8 reads=121 writes=172
+PASS LED short divider and watchdog, ID/result/timeout/invalid fault handling, reboot

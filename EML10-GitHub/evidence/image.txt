@@ -1,0 +1,1 @@
+PASS ELF entry 0x60020000, Intel HEX local offset 0, binary and words identical, bytes 788
