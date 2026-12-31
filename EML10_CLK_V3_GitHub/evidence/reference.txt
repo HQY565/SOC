@@ -1,0 +1,3 @@
+Software C model only, all in-range Q12 pairs vs double precision
+pairs=34897455 over_6LSB=0 max_abs_LSB=1.873753921 max_abs_real=0.000457459453
+one worst case in Q12: X=2802 Y=4925 result=7365
